@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pneumonia Detection - AI Medical Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🫁 Pneumonia Detection</h1>
+        <p>AI-powered chest X-ray analysis for pneumonia detection</p>
+    </header>
+
+    <main>
+        <section id="upload">
+            <h2>Upload Chest X-Ray</h2>
+            <div class="upload-container">
+                <input type="file" id="xray-upload" accept="image/*" onchange="handleFileUpload(event)">
+                <div id="image-preview">
+                    <p>Drag and drop an X-ray image here or click to browse</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" style="display: none;">
+            <h2>Analysis Results</h2>
+            <div id="prediction-result">
+                <div class="result-card">
+                    <h3 id="prediction-text">Analyzing...</h3>
+                    <p id="confidence-text">Confidence: --</p>
+                    <div class="progress-bar">
+                        <div id="confidence-bar" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info">
+            <h2>About This Tool</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🔬 Advanced AI</h3>
+                    <p>Uses deep learning to analyze chest X-rays for pneumonia detection</p>
+                </div>
+                <div class="info-card">
+                    <h3>⚡ Fast Results</h3>
+                    <p>Get instant analysis with high accuracy</p>
+                </div>
+                <div class="info-card">
+                    <h3>📊 Reliable</h3>
+                    <p>Trained on thousands of medical images</p>
+                </div>
+                <div class="info-card">
+                    <h3>🔒 Private</h3>
+                    <p>Images are processed locally, not stored</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="disclaimer">
+            <h2>⚠️ Medical Disclaimer</h2>
+            <p><strong>This tool is for educational purposes only.</strong> It is not a substitute for professional medical diagnosis. Always consult with qualified healthcare providers for medical decisions.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with PyTorch & Custom AI Optimizer | Dataset: <a href="https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia" target="_blank">Chest X-Ray Images</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
